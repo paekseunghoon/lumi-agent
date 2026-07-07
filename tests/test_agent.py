@@ -25,7 +25,7 @@ class TestState:
             user_id="test-user",
         )
 
-        assert state["session_id"] == "test-session"
+        assert state["session_id"] == "test-session"  # 기대하는 결과값들
         assert state["user_id"] == "test-user"
         assert state["messages"] == []
         assert state["intent"] is None
@@ -55,7 +55,7 @@ class TestEdges:
             "user_id": None,
         }
 
-        result = route_by_intent(state)
+        result = route_by_intent(state)  # intend 가 chat 이므로 기대값은 response
         assert result == "response"
 
     def test_route_by_intent_rag(self):

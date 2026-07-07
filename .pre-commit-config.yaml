@@ -18,7 +18,7 @@ repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.8.6
     hooks:
-      # 린트 검사 + 자동 수정
+      # 린트 검사 + 자동 수정   유닛 테스트는 오래 걸려서 린트만 등록했으
       - id: ruff
         args: [--fix, --exit-non-zero-on-fix]
         types_or: [python, pyi]
